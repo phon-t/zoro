@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Zoro chicken mascot sleeping">
+  <!-- Relaxed crest -->
+  <path d="M41 37 C37 26, 48 24, 53 33 C57 25, 67 27, 65 36 Z" fill="#151519"/>
+  <!-- Cozy loaf body -->
+  <path d="M24 72 C24 50, 40 38, 60 38 C81 38, 95 50, 95 72 C95 89, 82 97, 60 97 C38 97, 24 89, 24 72 Z" fill="#FFFFFF" stroke="#151519" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Closed peaceful eyes (u u) -->
+  <path d="M46 63 Q52 69 58 63" fill="none" stroke="#151519" stroke-width="4" stroke-linecap="round"/>
+  <path d="M68 63 Q74 69 80 63" fill="none" stroke="#151519" stroke-width="4" stroke-linecap="round"/>
+  <!-- Tiny beak -->
+  <path d="M61 70 L67 72.5 L61 75 Z" fill="#151519"/>
+  <!-- Cozy tucked wing -->
+  <path d="M35 76 C40 84, 51 86, 56 80" fill="none" stroke="#151519" stroke-width="3.8" stroke-linecap="round"/>
+  <!-- Small Zzz ink letters -->
+  <path d="M88 34 L97 34 L88 42 L97 42" fill="none" stroke="#151519" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M100 22 L107 22 L100 28 L107 28" fill="none" stroke="#151519" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

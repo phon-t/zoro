@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Zoro chicken mascot happy">
+  <!-- Perky crest -->
+  <path d="M39 29 C32 14, 46 10, 51 23 C54 10, 67 13, 64 26 C71 17, 81 23, 73 32 Z" fill="#151519"/>
+  <!-- Bouncy silhouette -->
+  <path d="M26 63 C26 40, 42 29, 61 29 C81 29, 94 41, 94 62 C94 82, 80 93, 60 93 C40 93, 26 83, 26 63 Z" fill="#FFFFFF" stroke="#151519" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Happy curved arc eyes (^ ^) -->
+  <path d="M46 57 Q52 49 58 57" fill="none" stroke="#151519" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M68 57 Q74 49 80 57" fill="none" stroke="#151519" stroke-width="4.2" stroke-linecap="round"/>
+  <!-- Open cheerful beak -->
+  <path d="M60 61 L69 64.5 L60 68 Z" fill="#151519" stroke="#151519" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Little celebratory wing lift -->
+  <path d="M33 65 C25 60, 22 53, 28 49" fill="none" stroke="#151519" stroke-width="4" stroke-linecap="round"/>
+  <path d="M88 65 C96 60, 99 53, 93 49" fill="none" stroke="#151519" stroke-width="4" stroke-linecap="round"/>
+  <!-- Tiny sparkle ink ticks -->
+  <path d="M98 28 L104 22 M103 33 L109 32" stroke="#151519" stroke-width="3" stroke-linecap="round"/>
+  <!-- Hopping feet -->
+  <path d="M50 93 L47 101 M70 93 L73 101" stroke="#151519" stroke-width="4.2" stroke-linecap="round"/>
+</svg>

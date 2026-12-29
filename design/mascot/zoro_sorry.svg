@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Zoro chicken mascot sorry">
+  <!-- Droopy crest -->
+  <path d="M40 34 C35 23, 47 19, 52 29 C55 21, 66 22, 65 32 C70 27, 77 30, 72 37 Z" fill="#151519"/>
+  <!-- Slightly slumped body -->
+  <path d="M27 68 C27 46, 43 34, 62 34 C82 34, 93 47, 93 67 C93 87, 80 97, 60 97 C40 97, 27 88, 27 68 Z" fill="#FFFFFF" stroke="#151519" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Worried brows + dot eyes -->
+  <path d="M46 52 L56 55" stroke="#151519" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M80 52 L70 55" stroke="#151519" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="53" cy="61" r="4" fill="#151519"/>
+  <circle cx="73" cy="61" r="4" fill="#151519"/>
+  <!-- Sweat drop -->
+  <path d="M85 45 C88 50, 88 54, 85 54 C82 54, 82 50, 85 45 Z" fill="#151519"/>
+  <!-- Small downward beak -->
+  <path d="M60 68 L66 71 L60 73 Z" fill="#151519" stroke="#151519" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Feet -->
+  <path d="M52 97 L52 104 M48 104 L56 104 M68 97 L68 104 M64 104 L72 104" stroke="#151519" stroke-width="4.2" stroke-linecap="round"/>
+</svg>

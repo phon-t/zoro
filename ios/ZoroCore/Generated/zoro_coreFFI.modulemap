@@ -1,0 +1,4 @@
+module zoro_coreFFI {
+    header "zoro_coreFFI.h"
+    export *
+}

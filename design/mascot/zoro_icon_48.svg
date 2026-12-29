@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Zoro side-profile chicken mascot">
+  <!-- 3 chunky solid black ink petals fanning upper-left -->
+  <path d="M51 50 C43 36, 38 22, 46 19 C54 16, 63 31, 61 48 Z" fill="#18171A"/>
+  <path d="M47 55 C33 46, 22 38, 27 31 C32 24, 46 33, 54 48 Z" fill="#18171A"/>
+  <path d="M45 63 C31 62, 22 57, 25 50 C28 44, 41 47, 49 55 Z" fill="#18171A"/>
+  <!-- Pure white round side-profile bird silhouette + tiny horizontal right beak -->
+  <path d="M40 68 C40 50, 54 38, 70 38 C85 38, 95 50, 95 65 C95 68, 94.6 70.5, 94 72.5 L105 73.2 C108 73.5, 108.5 78.2, 105 78.8 L92 79.8 C87 89, 77 95, 66 95 C50 95, 40 84, 40 68 Z" fill="#FFFFFF"/>
+  <!-- Single bold solid black oval eye -->
+  <ellipse cx="64" cy="72" rx="6.6" ry="9.2" fill="#18171A"/>
+</svg>

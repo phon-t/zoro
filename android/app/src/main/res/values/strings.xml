@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zoro</string>
+    <string name="accessibility_service_label">Zoro Screen Assistant</string>
+    <string name="accessibility_service_description">Zoro uses Android Accessibility to read on-screen UI elements and perform taps, typing, scrolling, and navigation ONLY when you ask it to run a task. You can pause or stop at any time, and destructive actions always ask your confirmation first.</string>
+</resources>

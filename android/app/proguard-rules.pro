@@ -1,0 +1,3 @@
+-keep class uniffi.zoro_core.** { *; }
+-keep class com.sun.jna.** { *; }
+-keep class * implements com.sun.jna.** { *; }
