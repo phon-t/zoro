@@ -30,8 +30,8 @@ jobs:
           targets: aarch64-linux-android,x86_64-linux-android
       - name: Setup Android SDK & NDK
         uses: android-actions/setup-android@v3
-      - name: Install Android NDK
-        run: yes | sdkmanager "ndk;29.0.14206865"
+        with:
+          packages: "platforms;android-35 build-tools;34.0.0 ndk;27.2.12479018"
       - name: Build Rust UniFFI bindings and Android .so libraries
         run: ./scripts/build_rust_bindings.sh
       - name: Run Android unit tests & assemble debug APK/AAB
